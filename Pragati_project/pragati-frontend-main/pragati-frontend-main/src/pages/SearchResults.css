@@ -1,0 +1,76 @@
+.search-results-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+}
+
+.search-results-container h1 {
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.results-count {
+  color: #7f8c8d;
+  margin-bottom: 2rem;
+}
+
+.search-tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #ecf0f1;
+}
+
+.search-tabs .tab {
+  padding: 1rem 2rem;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  color: #7f8c8d;
+  cursor: pointer;
+  transition: all 0.3s;
+  border-bottom: 3px solid transparent;
+}
+
+.search-tabs .tab:hover {
+  color: #3498db;
+}
+
+.search-tabs .tab.active {
+  color: #3498db;
+  border-bottom-color: #3498db;
+}
+
+.results-section {
+  margin-bottom: 3rem;
+}
+
+.results-section h2 {
+  font-size: 1.5rem;
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.no-results {
+  text-align: center;
+  padding: 5rem 2rem;
+  background: white;
+  border-radius: 10px;
+}
+
+.no-results h2 {
+  font-size: 2rem;
+  color: #7f8c8d;
+  margin-bottom: 1rem;
+}
+
+.no-results p {
+  color: #95a5a6;
+}

@@ -1,0 +1,26 @@
+.voice-search-btn {
+  padding: 0.6rem 1.2rem;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size:1rem;
+transition: all 0.3s;
+margin-left: 0.5rem;
+}
+.voice-search-btn:hover {
+background-color: #c0392b;
+}
+.voice-search-btn.listening {
+animation: pulse 1.5s infinite;
+background-color: #27ae60;
+}
+@keyframes pulse {
+0%, 100% {
+transform: scale(1);
+}
+50% {
+transform: scale(1.1);
+}
+}
